@@ -1,0 +1,11 @@
+{
+  "name": "refsh",
+  "version": "1.0.0",
+  "description": "- 没有背景，做其他task刚好研究到这个",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC"
+}
